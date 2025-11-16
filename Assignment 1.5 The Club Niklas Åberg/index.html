@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+    <input type="number" id="ageInput" value="16">
+    <label for="age">AGE</label>
+    <input type="checkbox" id="vipCheckbox" checked>
+    <label for="vip">VIP</label>
+    <input type="button" value="Enter Moriska Paviljongen" id="enterBtn" onclick='
+let age = (document.getElementById("ageInput").value);
+let vip = (document.getElementById("vipCheckbox").checked);
+
+
+if (vip)
+alert("Welcome in my best VIP customer!");
+else {
+if (age >= 18) {
+alert("Access Granted");
+} else {
+alert("Access Denied");
+}
+}'>
+<script src="script.js"></script>
+</head>
+<body onclick="alert()">
+</body>
+</html>
